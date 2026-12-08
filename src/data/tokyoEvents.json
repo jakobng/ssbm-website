@@ -1,18 +1,34 @@
 [
   {
-    "id": "startgg-971767-1749003",
-    "title": "Melee Singles (1v1)",
-    "tournamentName": "Shuuten Tokyo #31（終点東京）",
-    "startAt": "2026-12-05T03:00:00.000Z",
-    "endAt": "2026-12-26T09:00:00.000Z",
-    "venue": "JP",
-    "address": "Tokyo, Japan",
+    "id": "startgg-981501-1769724",
+    "title": "Melee Singles",
+    "tournamentName": "The SourDojo #12",
+    "startAt": "2026-12-26T08:30:00.000Z",
+    "endAt": "2026-12-26T14:00:00.000Z",
+    "venue": "Musashino, JP",
+    "address": "Kichijōji, Musashino, Tokyo, Japan",
     "prefecture": "Tokyo",
-    "latitude": 35.6764225,
-    "longitude": 139.650027,
+    "latitude": 35.704096,
+    "longitude": 139.5802054,
     "type": "tournament",
-    "sourceUrl": "https://www.start.gg/tournament/shuuten-tokyo-31/event/melee-singles-1v1",
+    "sourceUrl": "https://www.start.gg/tournament/the-sourdojo-12/event/melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-05T02:42:12.735Z"
+    "lastVerifiedAt": "2026-12-08T06:55:30.779Z"
+  },
+  {
+    "id": "startgg-981414-1769546",
+    "title": "スマブラDX シングルス/Melee Singles",
+    "tournamentName": "BattleGateWay #54",
+    "startAt": "2027-01-16T02:00:00.000Z",
+    "endAt": "2027-01-16T11:00:00.000Z",
+    "venue": "大田区産業プラザPiO",
+    "address": "日本、〒164-0001 東京都中野区中野３丁目３３−１８",
+    "prefecture": "Tokyo",
+    "latitude": 35.7029949,
+    "longitude": 139.6653158,
+    "type": "tournament",
+    "sourceUrl": "https://www.start.gg/tournament/battlegateway-54/event/dx-melee-singles",
+    "sourceName": "start.gg",
+    "lastVerifiedAt": "2026-12-08T06:55:30.779Z"
   }
 ]
