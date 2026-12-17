@@ -1,5 +1,21 @@
 [
   {
+    "id": "startgg-984534-1776160",
+    "title": "Melee Singles",
+    "tournamentName": "JAT宅８",
+    "startAt": "2026-12-18T10:00:00.000Z",
+    "endAt": "2026-12-18T14:00:00.000Z",
+    "venue": "Setagaya City, JP",
+    "address": "Chitose-Funabashi Station, 1-chōme-1 Funabashi, Setagaya City, Tokyo 156-0055, Japan",
+    "prefecture": "Tokyo",
+    "latitude": 35.647502,
+    "longitude": 139.6238843,
+    "type": "tournament",
+    "sourceUrl": "https://www.start.gg/tournament/jat/event/melee-singles",
+    "sourceName": "start.gg",
+    "lastVerifiedAt": "2026-12-17T01:38:54.844Z"
+  },
+  {
     "id": "startgg-981501-1769724",
     "title": "Melee Singles",
     "tournamentName": "The SourDojo #12",
@@ -13,7 +29,7 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/the-sourdojo-12/event/melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-14T09:13:04.015Z"
+    "lastVerifiedAt": "2026-12-17T01:38:54.845Z"
   },
   {
     "id": "startgg-981414-1769546",
@@ -29,6 +45,22 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/battlegateway-54/event/dx-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-14T09:13:04.015Z"
+    "lastVerifiedAt": "2026-12-17T01:38:54.845Z"
+  },
+  {
+    "id": "startgg-978546-1763598",
+    "title": "Melee Singles",
+    "tournamentName": "aMSa's Island",
+    "startAt": "2027-02-27T02:00:00.000Z",
+    "endAt": "2027-02-28T13:00:00.000Z",
+    "venue": "Nakano City, JP",
+    "address": "Japan, 〒164-0001 Tokyo, Nakano City, Nakano, 3-chōme−33−１８ フェルテ中野 B1F",
+    "prefecture": "Tokyo",
+    "latitude": 35.7029715,
+    "longitude": 139.665379,
+    "type": "tournament",
+    "sourceUrl": "https://www.start.gg/tournament/amsa-s-island/event/melee-singles",
+    "sourceName": "start.gg",
+    "lastVerifiedAt": "2026-12-17T01:38:54.845Z"
   }
 ]
