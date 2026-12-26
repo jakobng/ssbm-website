@@ -13,7 +13,7 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/the-sourdojo-12/event/melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-23T00:51:11.412Z"
+    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
   },
   {
     "id": "startgg-984534-1776160",
@@ -29,7 +29,7 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/jat/event/melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-23T00:51:11.412Z"
+    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
   },
   {
     "id": "startgg-981414-1769546",
@@ -45,7 +45,7 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/battlegateway-54/event/dx-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-23T00:51:11.412Z"
+    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
   },
   {
     "id": "startgg-978546-1776776",
@@ -61,6 +61,6 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/amsa-s-island/event/waitlist-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-23T00:51:11.412Z"
+    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
   }
 ]
