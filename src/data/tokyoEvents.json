@@ -1,19 +1,19 @@
 [
   {
-    "id": "startgg-981501-1769724",
-    "title": "Melee Singles",
-    "tournamentName": "The SourDojo #12",
-    "startAt": "2026-12-26T08:30:00.000Z",
-    "endAt": "2026-12-26T14:00:00.000Z",
-    "venue": "Musashino, JP",
-    "address": "Kichijōji, Musashino, Tokyo, Japan",
-    "prefecture": "Tokyo",
-    "latitude": 35.704096,
-    "longitude": 139.5802054,
+    "id": "startgg-986802-1780805",
+    "title": "kannai-gg/Melee singles 昼の部",
+    "tournamentName": "関内GG #24 新年初大会/kannai-gg",
+    "startAt": "2027-01-04T04:00:00.000Z",
+    "endAt": "2027-01-04T12:30:00.000Z",
+    "venue": "横浜市技能文化会館",
+    "address": "日本、〒231-8575 神奈川県横浜市中区万代町２丁目４−７",
+    "prefecture": "Kanagawa",
+    "latitude": 35.4419858,
+    "longitude": 139.6349043,
     "type": "tournament",
-    "sourceUrl": "https://www.start.gg/tournament/the-sourdojo-12/event/melee-singles",
+    "sourceUrl": "https://www.start.gg/tournament/gg-24-kannai-gg/event/kannai-gg-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
+    "lastVerifiedAt": "2026-12-29T03:17:40.265Z"
   },
   {
     "id": "startgg-984534-1776160",
@@ -29,7 +29,7 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/jat/event/melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
+    "lastVerifiedAt": "2026-12-29T03:17:40.265Z"
   },
   {
     "id": "startgg-981414-1769546",
@@ -45,7 +45,23 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/battlegateway-54/event/dx-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
+    "lastVerifiedAt": "2026-12-29T03:17:40.265Z"
+  },
+  {
+    "id": "startgg-986807-1780811",
+    "title": "Kurobra/Melee Singles",
+    "tournamentName": "第55回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra55",
+    "startAt": "2027-02-06T01:00:00.000Z",
+    "endAt": "2027-02-06T10:00:00.000Z",
+    "venue": "横浜市技能文化会館",
+    "address": "日本、〒231-8575 神奈川県横浜市中区万代町２丁目４−７",
+    "prefecture": "Kanagawa",
+    "latitude": 35.4419858,
+    "longitude": 139.6349043,
+    "type": "tournament",
+    "sourceUrl": "https://www.start.gg/tournament/55-kurobra55/event/kurobra-melee-singles",
+    "sourceName": "start.gg",
+    "lastVerifiedAt": "2026-12-29T03:17:40.265Z"
   },
   {
     "id": "startgg-978546-1776776",
@@ -61,6 +77,6 @@
     "type": "tournament",
     "sourceUrl": "https://www.start.gg/tournament/amsa-s-island/event/waitlist-melee-singles",
     "sourceName": "start.gg",
-    "lastVerifiedAt": "2026-12-26T00:42:30.226Z"
+    "lastVerifiedAt": "2026-12-29T03:17:40.265Z"
   }
 ]
